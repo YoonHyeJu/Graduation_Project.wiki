@@ -13,4 +13,16 @@ Gavis is an artificial intelligence secretary who helps students study at Gachon
 - Select group
 - Enter data period and duration
 - Time extracted
+![KakaoTalk_20210612_205127023](https://user-images.githubusercontent.com/44489165/121775050-3d726a80-cbc0-11eb-9688-1e80c1a3eaf8.png)
+
+3. Auto-write Mail
+- User enters keywords
+- Automatically writes email and send it
+- viewing mail
+
+4. Chatbot
+- All functions in this application are available on chatbot.
+- The following video is an example of a schedule modification using a chatbot.
+<img src = "https://user-images.githubusercontent.com/44489165/121775916-2da95500-cbc5-11eb-9df9-73896dff4b7d.gif
+" width="400" height="400">
 
