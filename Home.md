@@ -23,6 +23,7 @@ Gavis is an artificial intelligence secretary who helps students study at Gachon
 4. Chatbot
 - All functions in this application are available on chatbot.
 - The following video is an example of a schedule modification using a chatbot.
+
 <img src = "https://user-images.githubusercontent.com/44489165/121775916-2da95500-cbc5-11eb-9df9-73896dff4b7d.gif
 " width="400" height="400">
 
