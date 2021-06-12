@@ -21,8 +21,24 @@ Gets the entity 'Date', 'What you want to modify', and 'Schedule Name' required 
 **3. Identify detailed entity types**
 
 At this point, the original date of the schedule was implemented so that it could be possible for both a specific date, such as today, or a period, such as this week.
+Also, we have implemented the functions that you want to modify by dividing the time only, the date only, or the time and the date all into three categories.
 
 <img src = "https://user-images.githubusercontent.com/44489165/121780789-d616e380-cbdc-11eb-809c-58cbf677c2e7.png" width = "350" height = "210">
 
+**4. Database Searching**
 
+`Schedules corresponding to a single data or period are read from the database in turn`
 
+-> `Count how many schedules are there that contain a user-schedule entity`
+
+-> `More than one: Ask the user to choose
+1: Determining it by the schedule
+0: The string similarity test determines the most similar schedule`
+
+**5. Execute function**
+
+Finally, when the user receives a choice or a positive response, the data in the database for the corresponding schedule is modified to the user's desired content.
+
+<img src = "https://user-images.githubusercontent.com/44489165/121783357-04022500-cbe9-11eb-9516-bf6da177745e.JPG" width = "550" height = "300">
+
+In addition, sentences that ignore small typos or spaces are also well matched.
