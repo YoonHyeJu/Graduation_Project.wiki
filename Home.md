@@ -5,3 +5,4 @@ Gavis is an artificial intelligence secretary who helps students study at Gachon
 ## Demo
 1. About Schedule management 
 - Calendar
+![KakaoTalk_20210612_200426836](https://user-images.githubusercontent.com/44489165/121773855-bb7f4300-cbb9-11eb-8a42-451d7135b000.png)
