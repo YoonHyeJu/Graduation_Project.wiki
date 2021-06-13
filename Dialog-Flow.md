@@ -68,6 +68,7 @@ Drag the key words in the training phrases.
 
 Then the following UI is created. A new entity can be created by pressing the button at the bottom.
 Of course, it is okay to use the entity defined by default in the system.
+
 <img src = 'https://user-images.githubusercontent.com/44489165/121796953-ffc12080-cc57-11eb-8199-e5ad67c99849.png' width = '300' height='400'>
 
 
