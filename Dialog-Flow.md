@@ -73,7 +73,7 @@ Of course, it is okay to use the entity defined by default in the system.
 
 ----------------
 
-## How it works with Android Studio
+## How it works in Android Studio
 
 Distribute the following two files to Firebase Firefunctions.
 
