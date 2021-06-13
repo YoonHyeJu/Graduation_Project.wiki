@@ -1,17 +1,19 @@
-- Garvis
+### Garvis
   - [Home][home]
   - [Starting Guide][starting_guide]
   - [Marketing Plan][marketing]
 
-- Document
-  - Database
-    - [Firebase][firebase]
-  - Chatbot
-    - [Chatbot Structure][chat_struct]
-    - [Chatbot Process][chat_process]
-    - [Dialog Flow][dialog]
-  - Mail
-    - [JavaMail API][java] 
+### Document
+#### - Database
+  - [Firebase][firebase]
+
+#### - Chatbot
+  - [Chatbot Structure][chat_struct]
+  - [Chatbot Process][chat_process]
+  - [Dialog Flow][dialog]
+
+#### - Mail
+  - [JavaMail API][java] 
 
 [home]: https://github.com/YoonHyeJu/Graduation_Project/wiki
 [starting_guide]: https://github.com/YoonHyeJu/Graduation_Project/wiki/Starting-Guide
