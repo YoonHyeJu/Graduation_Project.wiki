@@ -5,6 +5,7 @@ Gavis is an artificial intelligence secretary who helps students study at Gachon
 Below is the link of PPT. with all the contents organized.
 
 [PPT Link](https://drive.google.com/file/d/1XL2QTZ-PYkVlRTL4KUP_VU6zAb3G95Yu/view?usp=sharing)
+
 [Presentation Video Link](https://www.youtube.com/watch?v=jKwouk3zATU)
 
 ## Demo
