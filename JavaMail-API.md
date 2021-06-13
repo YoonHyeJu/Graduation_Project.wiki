@@ -57,6 +57,7 @@ Go to mail-related Activity and allow permission to use the internet in `protect
     import javax.mail.internet.MimeMessage;
 
 ```
+
 It receives smtp information supported by Google and delivers it to MimeMessage objects.
    
 ```
@@ -80,7 +81,25 @@ public GMailSender(String user, String password) {
     }
 ```
 
+The mail is sent using the code below.
 
+```
+public synchronized void sendMail(String subject, String body, String recipients) throws Exception {
+        MimeMessage message = new MimeMessage(session);
+        DataHandler handler = new DataHandler(new ByteArrayDataSource(body.getBytes(), "text/plain")); //본문 내용을 byte단위로 쪼개어 전달
+        message.setSender(new InternetAddress(user));  //본인 이메일 설정
+        message.setSubject(subject); //해당 이메일의 본문 설정
+        Log.d("Tag11","=>"+subject+user+password);
+        message.setDataHandler(handler);
+        if (recipients.indexOf(',') > 0)
+            message.setRecipients(Message.RecipientType.TO, InternetAddress.parse(recipients));
+        else
+            message.setRecipient(Message.RecipientType.TO, new InternetAddress(recipients));
+        Transport.send(message); //메시지 전달
+    }
+```
+
+If you want to see the full code associated with the mail, look at the `GMailSender.java` code on the repository
 
 
 
