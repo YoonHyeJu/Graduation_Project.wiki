@@ -1,7 +1,7 @@
 ## Overall Process
 The overall process structure of the chatbot system is shown below.
 
-<img src="https://user-images.githubusercontent.com/44489165/121779498-ecba3c00-cbd6-11eb-9842-f89b27db6fc9.png" width="500" height="500">
+<img src="https://user-images.githubusercontent.com/44489165/121779498-ecba3c00-cbd6-11eb-9842-f89b27db6fc9.png" width="500" height="300">
 
 
 We will explain the contents of the schedule correction function among various functions as an example.
