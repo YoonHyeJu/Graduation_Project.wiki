@@ -2,6 +2,7 @@
 > Save and synchronize your data to a NoSQL cloud database. Data is synchronized in real time across all clients and data is also available when apps are offline.
 The Firebase real-time database is a cloud hosting database. The data is stored in JSON and synchronized in real time to all connected clients. When cross-platform apps are built with iOS, Android, and JavaScript SDK, all clients share a single real-time database instance and receive the latest data with automatic updates.
 
+
 ## Installation and Setup on Android
 ### Connect apps to Firebase
 Adding Firebase to an Android project
@@ -35,6 +36,8 @@ Use Firebase Android BoM to declare dependencies of the real-time database Andro
 
 ### Real-time database rule configuration
 Can define the structure of data, how it is indexed, and the conditions under which data can be read and written in the declarative rule language provided by real-time databases.
+
+-------------------
 
 ## Add Firebase to Android project
 ### Basic Requirements
@@ -136,7 +139,8 @@ https://console.firebase.google.com/
 #### 4. Add a Firebase SDK to an App
 1. Use Firebase Android BoM to declare the dependency of the Firebase product you want the app to use. The module (app-level) Gradle file (typically `app/build.gradle`) declares the dependent entry.
 
-    dependencies {
+```
+dependencies {
       // ...
       
       // Import the Firebase BoM
@@ -153,5 +157,24 @@ https://console.firebase.google.com/
       implementation 'com.google.firebase:firebase-firestore'
     }
 
+```
+    
 2. Synchronize apps to see if all dependent items have the required version.
- 
+
+-------------------------------------------------------- 
+
+## Using Firebase in this project
+
+Run the firebase instructions described above sequentially.
+
+Click Tools -> Firebase in Android Studio.
+
+<img src='https://user-images.githubusercontent.com/44489165/121801178-f4c6ba00-cc70-11eb-93b0-8316ad83d871.png' width='200' height='350'>
+
+Click 'Authentication' for users to log in to Google, 'Realtime Database' for database connections, and 'Cloud Functions for Firestore' for dialogflow.
+
+<img src='https://user-images.githubusercontent.com/44489165/121801303-a82fae80-cc71-11eb-8307-9563047106dd.png' width='200' height='350'>
+
+Proceed 'connect to firebase' for the above mentioned three items.
+
+<img src='https://user-images.githubusercontent.com/44489165/121801371-f04ed100-cc71-11eb-8ca3-5b0c0a894ecf.png' width='200' height='350'>
