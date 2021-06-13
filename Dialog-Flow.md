@@ -71,6 +71,8 @@ Of course, it is okay to use the entity defined by default in the system.
 
 <img src = 'https://user-images.githubusercontent.com/44489165/121796953-ffc12080-cc57-11eb-8199-e5ad67c99849.png' width = '300' height='400'>
 
+----------------
+
 ## How it works with Android Studio
 
 Distribute the following two files to Firebase Firefunctions.
