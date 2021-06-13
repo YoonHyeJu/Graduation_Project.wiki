@@ -71,8 +71,23 @@ Of course, it is okay to use the entity defined by default in the system.
 
 <img src = 'https://user-images.githubusercontent.com/44489165/121796953-ffc12080-cc57-11eb-8199-e5ad67c99849.png' width = '300' height='400'>
 
+## How it works with Android Studio
 
+Distribute the following two files to Firebase Firefunctions.
 
+These help Dialog Flow communicate with Android Studio.
+
+<img src = 'https://user-images.githubusercontent.com/44489165/121801525-b92cef80-cc72-11eb-8b9f-3402834377c0.JPG' width = '300' height='70'>
+
+Then the user sends a query from the Android studio and it goes into Cloud Function.
+
+Cloud Function will communicate with Dialogue Flow again.
+
+Dialogue flow responds to Cloud Function, and Cloud Function responds to Android Studio again.
+
+This method is repeated, and communication between the dialogue flow and the Android studio is achieved.
+
+<img src = 'https://user-images.githubusercontent.com/44489165/121801898-b29f7780-cc74-11eb-97d6-6a236afedfd2.png' width = '700' height='200'>
 
 
 
