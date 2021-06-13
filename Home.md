@@ -13,18 +13,22 @@ Below is the link of PPT. with all the contents organized.
 - Calendar
 - Timetable
 - Assignment List
-![KakaoTalk_20210612_200834221](https://user-images.githubusercontent.com/44489165/121773915-187af900-cbba-11eb-8535-7330998e720b.png)
+
+<img src = "https://user-images.githubusercontent.com/44489165/121773915-187af900-cbba-11eb-8535-7330998e720b.png" width="800" height = "450">
 
 **2. Team Project Scheduling**
 - Select group
 - Enter data period and duration
 - Time extracted
-![KakaoTalk_20210612_205127023](https://user-images.githubusercontent.com/44489165/121775050-3d726a80-cbc0-11eb-9688-1e80c1a3eaf8.png)
+
+<img src = "https://user-images.githubusercontent.com/44489165/121775050-3d726a80-cbc0-11eb-9688-1e80c1a3eaf8.png" width="800" height = "450">
 
 **3. Auto-write Mail**
 - User enters keywords
 - Automatically writes email and send it
 - viewing mail
+
+<img src = "https://user-images.githubusercontent.com/44489165/121803159-2b093700-cc7b-11eb-8d7d-28f8622373a4.JPG" width="800" height = "450">
 
 **4. Chatbot**
 - All functions in this application are available on chatbot.
